@@ -1,0 +1,6 @@
+Flask
+flask-cors
+gunicorn
+boto3
+requests
+python-dotenv
